@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "created": "2026-04-23T19:52:06.142Z",
+  "modified": "2026-04-23T19:58:16.973Z",
+  "objects": [
+    {
+      "id": "c8pm6pzxf",
+      "type": "rect",
+      "x": 87,
+      "y": 129,
+      "width": 1201,
+      "height": 701,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "097uu1utp",
+      "type": "rect",
+      "x": 105,
+      "y": 151,
+      "width": 1171,
+      "height": 669,
+      "data": {
+        "fill": null,
+        "stroke": "#2D7DD2",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "0idyeoxpf",
+      "type": "text",
+      "x": 849,
+      "y": 483,
+      "data": {
+        "content": "Hero Background Video",
+        "fontSize": 16,
+        "color": "#2D7DD2",
+        "bold": false
+      },
+      "width": 236,
+      "height": 21
+    },
+    {
+      "id": "tnfk4s045",
+      "type": "rect",
+      "x": 153,
+      "y": 371,
+      "width": 397,
+      "height": 432,
+      "data": {
+        "fill": null,
+        "stroke": "#3D7C2F",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "257hb1tqv",
+      "type": "text",
+      "x": 217,
+      "y": 433,
+      "data": {
+        "content": "Hero Text ",
+        "fontSize": 16,
+        "color": "#3D7C2F",
+        "bold": false
+      },
+      "width": 72,
+      "height": 21
+    },
+    {
+      "id": "8xxlzbt4w",
+      "type": "text",
+      "x": 236,
+      "y": 575,
+      "data": {
+        "content": "Hero subtext ",
+        "fontSize": 16,
+        "color": "#3D7C2F",
+        "bold": false
+      },
+      "width": 96,
+      "height": 21
+    },
+    {
+      "id": "5n9nlx46t",
+      "type": "rect",
+      "x": 122,
+      "y": 177,
+      "width": 1136,
+      "height": 129,
+      "data": {
+        "fill": null,
+        "stroke": "#000000",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "j16mfvs1c",
+      "type": "text",
+      "x": 137,
+      "y": 210,
+      "data": {
+        "content": "Logo",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 36,
+      "height": 21
+    },
+    {
+      "id": "9dmi35kp9",
+      "type": "text",
+      "x": 566,
+      "y": 212,
+      "data": {
+        "content": "shop",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 35,
+      "height": 21
+    }
+  ]
+}
